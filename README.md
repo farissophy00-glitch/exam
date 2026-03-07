@@ -1,5 +1,4 @@
-[index.html](https://github.com/user-attachments/files/25818613/index.html)
-<!DOCTYPE html>
+[index.html](https://github.com/user-attachments/files/25818710/index.html)[Uploading in<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -834,4 +833,4 @@
         document.addEventListener('DOMContentLoaded', initExam);
     </script>
 </body>
-</html>
+</html>dex.html…]()
